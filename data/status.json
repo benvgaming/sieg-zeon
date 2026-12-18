@@ -13,8 +13,8 @@
   },
   "current": {
     "status": "sold_out",
-    "checked_at": "2026-12-18T11:49:52Z",
-    "checked_at_local": "2026-12-18 20:49 JST"
+    "checked_at": "2026-12-18T17:11:35Z",
+    "checked_at_local": "2026-12-19 02:11 JST"
   },
   "last_available_at": null,
   "last_change_at": "2026-11-18T13:59:23Z",
@@ -289,6 +289,10 @@
     },
     {
       "at": "2026-12-18T11:49:52Z",
+      "status": "sold_out"
+    },
+    {
+      "at": "2026-12-18T17:11:35Z",
       "status": "sold_out"
     }
   ]
